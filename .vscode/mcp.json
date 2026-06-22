@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"docscanner": {
+			"type": "stdio",
+			"command": "python",
+			"args": [
+				"server.py"
+			]
+		}
+	},
+	"inputs": []
+}

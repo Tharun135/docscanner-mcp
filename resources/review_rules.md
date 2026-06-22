@@ -1,0 +1,5 @@
+Passive Voice
+Readability
+Terminology
+Capitalization
+Formatting
